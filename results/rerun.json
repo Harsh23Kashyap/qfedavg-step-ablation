@@ -1,0 +1,24 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked .venv (uv.lock, CPython 3.13.14, numpy 2.3.5), no new environment build; bytecode off (PYTHONDONTWRITEBYTECODE=1, python -B), user site off (PYTHONNOUSERSITE=1); the code keeps no data or result cache, data is regenerated from the seed",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 ./.venv/bin/python -B ./scripts/run_extension.py rerun-seed1 1"
+ ],
+ "scope": "data seed 1, all 3 arms (methods q1 and step_only, control q0), new directory results/rerun-seed1",
+ "compared": [
+  "results/extension/seed1_q0.json vs results/rerun-seed1/seed1_q0.json: all fields except seconds",
+  "results/extension/seed1_q1.json vs results/rerun-seed1/seed1_q1.json: all fields except seconds",
+  "results/extension/seed1_step_only.json vs results/rerun-seed1/seed1_step_only.json: all fields except seconds"
+ ],
+ "values_compared": 339,
+ "excluded_fields": [
+  "seconds"
+ ],
+ "tolerances": {
+  "all numeric fields": "absolute 1e-09 (PROTOCOL.md Rerun tolerance)",
+  "other fields": "exact"
+ },
+ "matched": true,
+ "differences": [],
+ "not_rerun": "seeds 2 to 5; PROTOCOL.md specifies a one-seed clean rerun"
+}

@@ -1,0 +1,6 @@
+{"t": 1796467978.386591, "seed": 1, "arm": "q0", "event": "start"}
+{"t": 1796468020.952945, "seed": 1, "arm": "q0", "event": "end", "returncode": 0, "seconds": 42.563}
+{"t": 1796468020.953994, "seed": 1, "arm": "q1", "event": "start"}
+{"t": 1796468060.838128, "seed": 1, "arm": "q1", "event": "end", "returncode": 0, "seconds": 39.882}
+{"t": 1796468060.839521, "seed": 1, "arm": "step_only", "event": "start"}
+{"t": 1796468097.410364, "seed": 1, "arm": "step_only", "event": "end", "returncode": 0, "seconds": 36.569}

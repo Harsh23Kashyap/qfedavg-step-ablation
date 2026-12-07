@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "title": "Fair Resource Allocation in Federated Learning",
+    "version": "arXiv 1905.10497v2",
+    "url": "https://arxiv.org/pdf/1905.10497v2",
+    "pdf_sha256": "acb4a29d9463ab70a841fa7dab1ee152d30a0b3a49ffe928cfc88bc4369d0c35"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3 Fair Federated Learning (3.1, 3.2, 3.3 with Algorithms 1 and 2)",
+    "4 Evaluation (4.1 Experimental Setup, 4.2 Fairness of q-FFL, 4.3 opening and uniform-sampling paragraph)",
+    "5 Conclusion",
+    "D Experimental Details (D.1, D.2.1, D.2.2, D.2.3)",
+    "E.1 Full results: Table 5 and Table 6"
+  ],
+  "pages_total": 27,
+  "pages_read": 11,
+  "pages_skimmed": 16,
+  "pages_read_list": [1, 2, 3, 4, 5, 6, 7, 8, 21, 22, 23],
+  "figures_total": 10,
+  "figures_inspected": [
+    "Figure 1 (page 2, caption read as text)",
+    "Figure 2 (page 7, inspected as a rendered image at 80 dpi)",
+    "Table 1 (page 7, text and image)",
+    "Table 4 (page 21, text)",
+    "Table 5 (page 23, text)",
+    "Table 6 (page 23, text)"
+  ],
+  "code": {
+    "repo": "https://github.com/litian96/fair_flearn",
+    "commit": "f09797113147b5ae66eb0348e93f575d5d63baed",
+    "license": "MIT",
+    "files_read": [
+      {"path": "README.md", "lines": 151},
+      {"path": "run.sh", "lines": 15},
+      {"path": "data/synthetic/generate_synthetic.py", "lines": 125},
+      {"path": "flearn/trainers/qffedavg.py", "lines": 70},
+      {"path": "flearn/trainers/fedbase.py (select_clients, aggregate2 only)", "lines": 40},
+      {"path": "flearn/models/synthetic/mclr.py (model and loss lines only)", "lines": 15}
+    ]
+  },
+  "excluded": [
+    {"path": "flearn/models/sent140, flearn/models/shakespeare, flearn/models/omniglot", "reason": "LSTM and meta-learning paths, not reproduced"},
+    {"path": "flearn/trainers/afl.py, flearn/trainers/maml.py, flearn/trainers/qffedsgd.py", "reason": "AFL comparison, meta-learning and efficiency experiments, not reproduced"},
+    {"path": "Appendix A, B, C (pages 14 to 20)", "reason": "proofs, alpha-fairness background, algorithm variants; skimmed only"},
+    {"path": "Sections 4.3 AFL part, 4.4, meta-learning (pages 9 to 10), references (pages 11 to 13), E.2 onward (pages 24 to 27)", "reason": "not the reproduced result; skimmed only"}
+  ],
+  "open_questions": [
+    "The released generator seeds nothing and splits 90/10, while Appendix D.2.3 says 80/10/10 with five partition seeds; the authors' exact Synthetic files are on Google Drive. Which split does Table 1 use, and should the local run regenerate data or use the Drive copy?",
+    "select_clients with sampling 2 weights devices by sample count, yet the trainer sets pk uniform; confirm which weighting the Table 1 Synthetic runs used.",
+    "How many of the 20,000 rounds are needed before the q = 0 against q = 1 gap in worst 10% accuracy appears; this decides the scaled setting.",
+    "Table 1 reports the average over data points, not devices (Table 7 has device averages); the reproduction must use the same definition."
+  ]
+}

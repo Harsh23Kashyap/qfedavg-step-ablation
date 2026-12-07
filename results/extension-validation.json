@@ -1,0 +1,847 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/seed1_q0.json": "dbe7df4e58a580031fc22ee847b37da1b54277e7467e76db1dcd841221a77254",
+  "results/extension/seed1_q0.receipt.json.gz": "fcc33f79c2044cf94ca94b1be56d496fa748d5134ee3874764074a421fe29c2b",
+  "results/extension/seed1_q1.json": "fc6fc1f0b4c7851412fe5465f1a7a2c0d41551478dc3c28c5311913c080b0c70",
+  "results/extension/seed1_q1.receipt.json.gz": "601caa0e00f5f7016b0808c8e4e937b5281c58a4ba2d3fb21b876e1b252ba6da",
+  "results/extension/seed1_step_only.json": "db41c88694046f7c4441423c7471024f57987c2c9fc9ac08be08c2a52090bff1",
+  "results/extension/seed1_step_only.receipt.json.gz": "44c20f31aec7cdc0a5db94658a05d46b5bbdd65ecdfebdd68a4e4b9b64f5c95b",
+  "results/extension/seed2_q0.json": "54a12ebfc57bedc0dc1eae225084b78b882b837d3b1874d369f70181769e6970",
+  "results/extension/seed2_q0.receipt.json.gz": "d80dde573ad6ecc9c650b048162475118b8cbe1d5dda9693163dd4100d61ab3a",
+  "results/extension/seed2_q1.json": "cd9fc0e82838c422b35e33a379592cb58454ce8a6916e4de6cfbaddd38712bcf",
+  "results/extension/seed2_q1.receipt.json.gz": "f4d7a60a4bd195c11d63415c71cead5d514f9e1d5c82f5e8854136aeed5ccd80",
+  "results/extension/seed2_step_only.json": "77f38809a950fd4443e7fd0d7064b9bd07b281513b0f7ffd7aef538663733099",
+  "results/extension/seed2_step_only.receipt.json.gz": "fc8530cebef068bca77eb189a196693635bcdb38c32a894a5701cd247fd94c54",
+  "results/extension/seed3_q0.json": "cdd8ef7c726e1073029de052a3503c752fa9748683c4c94e5beca1abdd0ff92f",
+  "results/extension/seed3_q0.receipt.json.gz": "7bce6bfeb0ba9273c7ee8ce28b1f481f42c524a406cb3ae5c52356dea615d89b",
+  "results/extension/seed3_q1.json": "55f592d47654ac73768d95a53792026b12cb253e89475572911665f043f6d6b1",
+  "results/extension/seed3_q1.receipt.json.gz": "730423622d943f1d8d019a5458443bd2ab78daa7e346db2983cd4f40764030cd",
+  "results/extension/seed3_step_only.json": "018714453bd35a5e1f72fd2df8c9108f3d2fba78e9fc6102300310d2b96931b3",
+  "results/extension/seed3_step_only.receipt.json.gz": "3418b4c0ad1c98d7cdc231c9d7c9fdde994fba307e3921eb52498da17a4cda7c",
+  "results/extension/seed4_q0.json": "5e206b451bd77ed0682bb60129c3348062b5dfc7e3ee19bd50596ddab9f45c3d",
+  "results/extension/seed4_q0.receipt.json.gz": "cb18ae450bc7d40a0772aa2fb70ea32bce13a90b69dca3e575cd125edd6d402c",
+  "results/extension/seed4_q1.json": "eeea5a8eacf9187142b6a503b1d995106a26edec5f2282382af6c338abe51662",
+  "results/extension/seed4_q1.receipt.json.gz": "5f0f872706c7ebdd762220bb692eadbd3fec1341cef034b0088b56de7651e5f4",
+  "results/extension/seed4_step_only.json": "a11478e25794b842941372210e0ff6d39130b239a7ffbc21e99e0d866a458374",
+  "results/extension/seed4_step_only.receipt.json.gz": "8966715e20631c86d29b68026cf054a162086473b7a55963a8f2f504e63ffdef",
+  "results/extension/seed5_q0.json": "3dae3124ae46b3bd2b5fc0b1450150d562abc391651dd689fdb9d57545965b9b",
+  "results/extension/seed5_q0.receipt.json.gz": "e69e97ba05406516532d292cf2b3c5fc1cc7a7afc648d5025141591831c005bb",
+  "results/extension/seed5_q1.json": "4469988851c2bfa7348c4f072a1de15304cbfeea46196c98ee25137d18437062",
+  "results/extension/seed5_q1.receipt.json.gz": "bb609e6950f8bb6b07dd2c39445304f0a94490b6db982d5a510dda7f15827634",
+  "results/extension/seed5_step_only.json": "1d0ec848976677130e0e4b08b0c56f4c7f2b8c4c9742c9d6cd2c5e6cb8e7e45a",
+  "results/extension/seed5_step_only.receipt.json.gz": "a73aa6bf6dbba9a1c6ffde9cae619343a25763a9c9f8d2a520aca6bd5a1f253e",
+  "results/extension/progress.jsonl": "29578a0fa4d9be69f5dfd516b5288bbaf92db003c2ee180dba4999f26421fc19",
+  "results/extension-analysis.json": "9795b4f951d4e96fa14ce6b8ca96a7014e2d32891940410a6a57ef92876d2b83",
+  "results/freeze.json": "9dc173c1fd7a439a1e9025569781fa260b0e1aa939db00ee76cbb1697f2f08df"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "file count",
+   "ok": true,
+   "detail": "15 arm files, 15 receipts, expected 15"
+  },
+  {
+   "name": "seed1_q0 identity",
+   "ok": true,
+   "detail": "seed 1 q 0.0 mode qffl rounds 2000"
+  },
+  {
+   "name": "seed1_q0 device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed1_q0 accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed1_q0 test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed1_q0 pooled average bound",
+   "ok": true,
+   "detail": "pooled average 72.6900 lies inside the device range"
+  },
+  {
+   "name": "seed1_q0 receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed1_q0 receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed1_q0 uniform weight share",
+   "ok": true,
+   "detail": "0.5000000000000001"
+  },
+  {
+   "name": "seed1_q1 identity",
+   "ok": true,
+   "detail": "seed 1 q 1.0 mode qffl rounds 2000"
+  },
+  {
+   "name": "seed1_q1 device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed1_q1 accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed1_q1 test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed1_q1 pooled average bound",
+   "ok": true,
+   "detail": "pooled average 66.9094 lies inside the device range"
+  },
+  {
+   "name": "seed1_q1 receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed1_q1 receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed1_step_only identity",
+   "ok": true,
+   "detail": "seed 1 q 1.0 mode step_only rounds 2000"
+  },
+  {
+   "name": "seed1_step_only device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed1_step_only accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed1_step_only test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed1_step_only pooled average bound",
+   "ok": true,
+   "detail": "pooled average 68.3204 lies inside the device range"
+  },
+  {
+   "name": "seed1_step_only receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed1_step_only receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed1_step_only uniform weight share",
+   "ok": true,
+   "detail": "0.5"
+  },
+  {
+   "name": "seed2_q0 identity",
+   "ok": true,
+   "detail": "seed 2 q 0.0 mode qffl rounds 2000"
+  },
+  {
+   "name": "seed2_q0 device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed2_q0 accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed2_q0 test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed2_q0 pooled average bound",
+   "ok": true,
+   "detail": "pooled average 69.9488 lies inside the device range"
+  },
+  {
+   "name": "seed2_q0 receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed2_q0 receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed2_q0 uniform weight share",
+   "ok": true,
+   "detail": "0.5000000000000001"
+  },
+  {
+   "name": "seed2_q1 identity",
+   "ok": true,
+   "detail": "seed 2 q 1.0 mode qffl rounds 2000"
+  },
+  {
+   "name": "seed2_q1 device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed2_q1 accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed2_q1 test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed2_q1 pooled average bound",
+   "ok": true,
+   "detail": "pooled average 52.6950 lies inside the device range"
+  },
+  {
+   "name": "seed2_q1 receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed2_q1 receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed2_step_only identity",
+   "ok": true,
+   "detail": "seed 2 q 1.0 mode step_only rounds 2000"
+  },
+  {
+   "name": "seed2_step_only device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed2_step_only accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed2_step_only test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed2_step_only pooled average bound",
+   "ok": true,
+   "detail": "pooled average 62.2403 lies inside the device range"
+  },
+  {
+   "name": "seed2_step_only receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed2_step_only receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed2_step_only uniform weight share",
+   "ok": true,
+   "detail": "0.5"
+  },
+  {
+   "name": "seed3_q0 identity",
+   "ok": true,
+   "detail": "seed 3 q 0.0 mode qffl rounds 2000"
+  },
+  {
+   "name": "seed3_q0 device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed3_q0 accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed3_q0 test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed3_q0 pooled average bound",
+   "ok": true,
+   "detail": "pooled average 81.3998 lies inside the device range"
+  },
+  {
+   "name": "seed3_q0 receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed3_q0 receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed3_q0 uniform weight share",
+   "ok": true,
+   "detail": "0.5000000000000001"
+  },
+  {
+   "name": "seed3_q1 identity",
+   "ok": true,
+   "detail": "seed 3 q 1.0 mode qffl rounds 2000"
+  },
+  {
+   "name": "seed3_q1 device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed3_q1 accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed3_q1 test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed3_q1 pooled average bound",
+   "ok": true,
+   "detail": "pooled average 71.2011 lies inside the device range"
+  },
+  {
+   "name": "seed3_q1 receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed3_q1 receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed3_step_only identity",
+   "ok": true,
+   "detail": "seed 3 q 1.0 mode step_only rounds 2000"
+  },
+  {
+   "name": "seed3_step_only device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed3_step_only accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed3_step_only test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed3_step_only pooled average bound",
+   "ok": true,
+   "detail": "pooled average 76.8556 lies inside the device range"
+  },
+  {
+   "name": "seed3_step_only receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed3_step_only receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed3_step_only uniform weight share",
+   "ok": true,
+   "detail": "0.5"
+  },
+  {
+   "name": "seed4_q0 identity",
+   "ok": true,
+   "detail": "seed 4 q 0.0 mode qffl rounds 2000"
+  },
+  {
+   "name": "seed4_q0 device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed4_q0 accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed4_q0 test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed4_q0 pooled average bound",
+   "ok": true,
+   "detail": "pooled average 57.6271 lies inside the device range"
+  },
+  {
+   "name": "seed4_q0 receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed4_q0 receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed4_q0 uniform weight share",
+   "ok": true,
+   "detail": "0.5000000000000001"
+  },
+  {
+   "name": "seed4_q1 identity",
+   "ok": true,
+   "detail": "seed 4 q 1.0 mode qffl rounds 2000"
+  },
+  {
+   "name": "seed4_q1 device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed4_q1 accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed4_q1 test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed4_q1 pooled average bound",
+   "ok": true,
+   "detail": "pooled average 50.3921 lies inside the device range"
+  },
+  {
+   "name": "seed4_q1 receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed4_q1 receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed4_step_only identity",
+   "ok": true,
+   "detail": "seed 4 q 1.0 mode step_only rounds 2000"
+  },
+  {
+   "name": "seed4_step_only device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed4_step_only accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed4_step_only test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed4_step_only pooled average bound",
+   "ok": true,
+   "detail": "pooled average 54.5662 lies inside the device range"
+  },
+  {
+   "name": "seed4_step_only receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed4_step_only receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed4_step_only uniform weight share",
+   "ok": true,
+   "detail": "0.5"
+  },
+  {
+   "name": "seed5_q0 identity",
+   "ok": true,
+   "detail": "seed 5 q 0.0 mode qffl rounds 2000"
+  },
+  {
+   "name": "seed5_q0 device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed5_q0 accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed5_q0 test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed5_q0 pooled average bound",
+   "ok": true,
+   "detail": "pooled average 74.5840 lies inside the device range"
+  },
+  {
+   "name": "seed5_q0 receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed5_q0 receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed5_q0 uniform weight share",
+   "ok": true,
+   "detail": "0.5000000000000001"
+  },
+  {
+   "name": "seed5_q1 identity",
+   "ok": true,
+   "detail": "seed 5 q 1.0 mode qffl rounds 2000"
+  },
+  {
+   "name": "seed5_q1 device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed5_q1 accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed5_q1 test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed5_q1 pooled average bound",
+   "ok": true,
+   "detail": "pooled average 59.9002 lies inside the device range"
+  },
+  {
+   "name": "seed5_q1 receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed5_q1 receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed5_step_only identity",
+   "ok": true,
+   "detail": "seed 5 q 1.0 mode step_only rounds 2000"
+  },
+  {
+   "name": "seed5_step_only device count",
+   "ok": true,
+   "detail": "100 of 100"
+  },
+  {
+   "name": "seed5_step_only accuracy range",
+   "ok": true,
+   "detail": "every device accuracy in [0, 1]"
+  },
+  {
+   "name": "seed5_step_only test metrics recomputed",
+   "ok": true,
+   "detail": "3 of 3 match"
+  },
+  {
+   "name": "seed5_step_only pooled average bound",
+   "ok": true,
+   "detail": "pooled average 70.7155 lies inside the device range"
+  },
+  {
+   "name": "seed5_step_only receipt",
+   "ok": true,
+   "detail": "returncode 0, receipt stdout agrees with the arm file"
+  },
+  {
+   "name": "seed5_step_only receipt command",
+   "ok": true,
+   "detail": "worker arguments match seed, q, mode, rounds and output name"
+  },
+  {
+   "name": "seed5_step_only uniform weight share",
+   "ok": true,
+   "detail": "0.5"
+  },
+  {
+   "name": "progress events",
+   "ok": true,
+   "detail": "15 start, 15 end, all return codes 0"
+  },
+  {
+   "name": "analysis seed membership",
+   "ok": true,
+   "detail": "seeds [1, 2, 3, 4, 5]"
+  },
+  {
+   "name": "seed1 D and precondition",
+   "ok": true,
+   "detail": "D 422.697521, q0 minus q1 328.326168"
+  },
+  {
+   "name": "seed1 q0 analysis row",
+   "ok": true,
+   "detail": "devices below q0 0 of 100"
+  },
+  {
+   "name": "seed1 q1 analysis row",
+   "ok": true,
+   "detail": "devices below q0 45 of 100"
+  },
+  {
+   "name": "seed1 step_only analysis row",
+   "ok": true,
+   "detail": "devices below q0 45 of 100"
+  },
+  {
+   "name": "seed2 D and precondition",
+   "ok": true,
+   "detail": "D 353.720397, q0 minus q1 484.409888"
+  },
+  {
+   "name": "seed2 q0 analysis row",
+   "ok": true,
+   "detail": "devices below q0 0 of 100"
+  },
+  {
+   "name": "seed2 q1 analysis row",
+   "ok": true,
+   "detail": "devices below q0 55 of 100"
+  },
+  {
+   "name": "seed2 step_only analysis row",
+   "ok": true,
+   "detail": "devices below q0 50 of 100"
+  },
+  {
+   "name": "seed3 D and precondition",
+   "ok": true,
+   "detail": "D 296.369704, q0 minus q1 487.282001"
+  },
+  {
+   "name": "seed3 q0 analysis row",
+   "ok": true,
+   "detail": "devices below q0 0 of 100"
+  },
+  {
+   "name": "seed3 q1 analysis row",
+   "ok": true,
+   "detail": "devices below q0 45 of 100"
+  },
+  {
+   "name": "seed3 step_only analysis row",
+   "ok": true,
+   "detail": "devices below q0 44 of 100"
+  },
+  {
+   "name": "seed4 D and precondition",
+   "ok": true,
+   "detail": "D 157.441087, q0 minus q1 592.574936"
+  },
+  {
+   "name": "seed4 q0 analysis row",
+   "ok": true,
+   "detail": "devices below q0 0 of 100"
+  },
+  {
+   "name": "seed4 q1 analysis row",
+   "ok": true,
+   "detail": "devices below q0 35 of 100"
+  },
+  {
+   "name": "seed4 step_only analysis row",
+   "ok": true,
+   "detail": "devices below q0 33 of 100"
+  },
+  {
+   "name": "seed5 D and precondition",
+   "ok": true,
+   "detail": "D 272.501286, q0 minus q1 264.171480"
+  },
+  {
+   "name": "seed5 q0 analysis row",
+   "ok": true,
+   "detail": "devices below q0 0 of 100"
+  },
+  {
+   "name": "seed5 q1 analysis row",
+   "ok": true,
+   "detail": "devices below q0 46 of 100"
+  },
+  {
+   "name": "seed5 step_only analysis row",
+   "ok": true,
+   "detail": "devices below q0 43 of 100"
+  },
+  {
+   "name": "primary endpoint D recomputed",
+   "ok": true,
+   "detail": "mean 300.5460, 95% t interval 177.8920 to 423.2000; largest bound difference from the report 1.99e-03"
+  },
+  {
+   "name": "precondition recomputed",
+   "ok": true,
+   "detail": "mean 431.3529, 95% t interval 266.5108 to 596.1949; largest bound difference from the report 2.68e-03"
+  },
+  {
+   "name": "mechanism high_loss_share recomputed",
+   "ok": true,
+   "detail": "mean 0.7476, 95% t interval 0.7237 to 0.7716; largest bound difference from the report 3.89e-07"
+  },
+  {
+   "name": "sign counts",
+   "ok": true,
+   "detail": "D positive on 5 of 5"
+  },
+  {
+   "name": "verdict follows protocol rule",
+   "ok": true,
+   "detail": "rule gives supported = True"
+  },
+  {
+   "name": "seal hash PROTOCOL.md",
+   "ok": true,
+   "detail": "matches results/freeze.json"
+  },
+  {
+   "name": "seal hash pyproject.toml",
+   "ok": true,
+   "detail": "matches results/freeze.json"
+  },
+  {
+   "name": "seal hash scripts/extension_worker.py",
+   "ok": true,
+   "detail": "matches results/freeze.json"
+  },
+  {
+   "name": "seal hash scripts/run_extension.py",
+   "ok": true,
+   "detail": "matches results/freeze.json"
+  },
+  {
+   "name": "seal hash src/qffl.py",
+   "ok": true,
+   "detail": "matches results/freeze.json"
+  },
+  {
+   "name": "seal hash tests/test_qffl.py",
+   "ok": true,
+   "detail": "matches results/freeze.json"
+  },
+  {
+   "name": "seal hash uv.lock",
+   "ok": true,
+   "detail": "matches results/freeze.json"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two device accuracies in seed1 q1",
+   "rejected": true
+  },
+  {
+   "name": "change a reported variance by 1.0 in seed2 step_only",
+   "rejected": true
+  },
+  {
+   "name": "remove one device from seed3 q0",
+   "rejected": true
+  },
+  {
+   "name": "drop seed 5 from the analysis",
+   "rejected": true
+  },
+  {
+   "name": "swap q1 and step_only labels on seed 4",
+   "rejected": true
+  },
+  {
+   "name": "change the reported mean D by 0.001",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 300.5459989457546,
+  "primary_ci95": [
+   177.8920404386668,
+   423.1999574528424
+  ],
+  "primary_sd": 98.78192384133165,
+  "D_per_seed": [
+   422.69752075861993,
+   353.72039653173965,
+   296.36970399993356,
+   157.4410873943375,
+   272.5012860441425
+  ],
+  "precondition_mean": 431.35289442735507,
+  "precondition_ci95": [
+   266.5108474919896,
+   596.1949413627206
+  ],
+  "mechanism_mean": 0.7476180458500418,
+  "seeds_D_positive": 5
+ },
+ "not_recomputed": [
+  "train metrics: the arm files keep only train summaries, not per-device train accuracy",
+  "test average_pct: pooled over test points, and per-device test counts are not in the outputs; only checked to lie inside the device accuracy range"
+ ],
+ "tolerances": {
+  "metrics": "relative 1e-09",
+  "ci95 bounds": "relative 0.0001: the analysis used t = 2.7764 (4 decimals) where this validator uses 2.7764451051977987"
+ }
+}

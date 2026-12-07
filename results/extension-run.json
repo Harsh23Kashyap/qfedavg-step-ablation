@@ -1,0 +1,28 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- ./.venv/bin/python ./scripts/run_extension.py extension",
+ "started": "2026-12-05T15:51:35+0530",
+ "finished": "2026-12-05T16:19:21+0530",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension/progress.jsonl",
+  "results/extension/seed1_q0.json",
+  "results/extension/seed1_q1.json",
+  "results/extension/seed1_step_only.json",
+  "results/extension/seed2_q0.json",
+  "results/extension/seed2_q1.json",
+  "results/extension/seed2_step_only.json",
+  "results/extension/seed3_q0.json",
+  "results/extension/seed3_q1.json",
+  "results/extension/seed3_step_only.json",
+  "results/extension/seed4_q0.json",
+  "results/extension/seed4_q1.json",
+  "results/extension/seed4_step_only.json",
+  "results/extension/seed5_q0.json",
+  "results/extension/seed5_q1.json",
+  "results/extension/seed5_step_only.json",
+  "results/extension-analysis.json",
+  "results/extension-run.log"
+ ],
+ "receipts": 15
+}

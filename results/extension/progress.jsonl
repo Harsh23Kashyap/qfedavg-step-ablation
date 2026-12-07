@@ -1,0 +1,30 @@
+{"t": 1796466206.03113, "seed": 1, "arm": "q0", "event": "start"}
+{"t": 1796466249.388337, "seed": 1, "arm": "q0", "event": "end", "returncode": 0, "seconds": 43.356}
+{"t": 1796466249.388927, "seed": 1, "arm": "q1", "event": "start"}
+{"t": 1796466305.196723, "seed": 1, "arm": "q1", "event": "end", "returncode": 0, "seconds": 55.807}
+{"t": 1796466305.197207, "seed": 1, "arm": "step_only", "event": "start"}
+{"t": 1796466349.600769, "seed": 1, "arm": "step_only", "event": "end", "returncode": 0, "seconds": 44.402}
+{"t": 1796466349.601421, "seed": 2, "arm": "q0", "event": "start"}
+{"t": 1796466425.548765, "seed": 2, "arm": "q0", "event": "end", "returncode": 0, "seconds": 75.946}
+{"t": 1796466425.5495, "seed": 2, "arm": "q1", "event": "start"}
+{"t": 1796466500.0824618, "seed": 2, "arm": "q1", "event": "end", "returncode": 0, "seconds": 74.532}
+{"t": 1796466500.085331, "seed": 2, "arm": "step_only", "event": "start"}
+{"t": 1796466566.469398, "seed": 2, "arm": "step_only", "event": "end", "returncode": 0, "seconds": 66.381}
+{"t": 1796466566.470127, "seed": 3, "arm": "q0", "event": "start"}
+{"t": 1796466796.488176, "seed": 3, "arm": "q0", "event": "end", "returncode": 0, "seconds": 230.017}
+{"t": 1796466796.489635, "seed": 3, "arm": "q1", "event": "start"}
+{"t": 1796467033.327038, "seed": 3, "arm": "q1", "event": "end", "returncode": 0, "seconds": 236.836}
+{"t": 1796467033.3279622, "seed": 3, "arm": "step_only", "event": "start"}
+{"t": 1796467310.344053, "seed": 3, "arm": "step_only", "event": "end", "returncode": 0, "seconds": 277.014}
+{"t": 1796467310.3453388, "seed": 4, "arm": "q0", "event": "start"}
+{"t": 1796467401.3496718, "seed": 4, "arm": "q0", "event": "end", "returncode": 0, "seconds": 91.001}
+{"t": 1796467401.3511622, "seed": 4, "arm": "q1", "event": "start"}
+{"t": 1796467491.579304, "seed": 4, "arm": "q1", "event": "end", "returncode": 0, "seconds": 90.227}
+{"t": 1796467491.580319, "seed": 4, "arm": "step_only", "event": "start"}
+{"t": 1796467599.1580958, "seed": 4, "arm": "step_only", "event": "end", "returncode": 0, "seconds": 107.569}
+{"t": 1796467599.158915, "seed": 5, "arm": "q0", "event": "start"}
+{"t": 1796467652.494572, "seed": 5, "arm": "q0", "event": "end", "returncode": 0, "seconds": 53.334}
+{"t": 1796467652.496115, "seed": 5, "arm": "q1", "event": "start"}
+{"t": 1796467710.0525398, "seed": 5, "arm": "q1", "event": "end", "returncode": 0, "seconds": 57.555}
+{"t": 1796467710.0534022, "seed": 5, "arm": "step_only", "event": "start"}
+{"t": 1796467761.4222562, "seed": 5, "arm": "step_only", "event": "end", "returncode": 0, "seconds": 51.366}

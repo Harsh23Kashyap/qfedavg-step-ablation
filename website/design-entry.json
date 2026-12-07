@@ -1,0 +1,9 @@
+{
+ "slug": "qfedavg-step-ablation",
+ "institution": "University of Chicago",
+ "area": "federated learning fairness: loss weighting against step length in q-FedAvg",
+ "accent": "#1e9c00",
+ "type_pairing": "Rockwell headings / Gill Sans text and controls / Menlo device ids and figures (system stacks)",
+ "archetype": "device roll-call split: question, the paper's result, our finding and the q = 1 control beside one saved seed's three-row device ruler, then the paper half beside our half under setting-named headings, then a seed bench with seed list, device ruler, device evidence, arm compare, step-through and export around one per-seed gap dot chart, then closed disclosures",
+ "signature": "three-row device ruler: each of the sampled devices is one tick on a 0 to 100% test accuracy rule, one row per arm, with the spread band marked"
+}

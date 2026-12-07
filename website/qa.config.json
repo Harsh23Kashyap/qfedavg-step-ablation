@@ -1,0 +1,17 @@
+{
+  "base": "/qfedavg-step/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["qfedavg-step-bench"],
+  "steps": [
+    {"name": "choose data seed 3", "actions": [{"click": "[data-seed='3']"}], "expect": [{"text": ["#seed-title", "Data seed 3"]}]},
+    {"name": "pick a device", "actions": [{"select": ["#device", "9"]}], "expect": [{"text": ["#seed-title", "device 10"]}]},
+    {"name": "compare step_only against q = 1", "actions": [{"select": ["#armA", "step_only"]}, {"select": ["#armB", "q1"]}], "expect": [{"text": ["#compare", "step_only against q = 1"]}]},
+    {"name": "open methods", "actions": [{"click": "summary"}], "expect": [{"visible": "details p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 5
+}

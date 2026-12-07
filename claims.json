@@ -1,0 +1,147 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Loss weighting carries most of q-FedAvg's variance drop here. The step_only arm minus q = 1 has a mean device accuracy variance gap of 300.5 percent squared, 95% interval 177.9 to 423.2, over 5 data seeds.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/D/mean",
+    "results/extension-analysis.json#/D/ci95",
+    "results/extension-validation.json#/recomputed"
+   ],
+   "display_values": [
+    "300.5",
+    "95%",
+    "177.9",
+    "423.2",
+    "5",
+    "1"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The gap is positive on 5 of 5 seeds, ranging from 157.4 to 422.7 percent squared.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/seeds_with_D_positive",
+    "results/extension-analysis.json#/per_seed"
+   ],
+   "display_values": [
+    "5",
+    "157.4",
+    "422.7"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Mean device test accuracy variance is 1409.5 at q = 0, 1278.7 for step_only and 978.1 at q = 1.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/per_seed"
+   ],
+   "display_values": [
+    "1409.5",
+    "1278.7",
+    "978.1",
+    "0",
+    "1"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "There was an effect to attribute: q = 0 minus q = 1 variance has a mean of 431.4, 95% interval 266.5 to 596.2.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/precondition_q0_minus_q1"
+   ],
+   "display_values": [
+    "431.4",
+    "95%",
+    "266.5",
+    "596.2",
+    "0",
+    "1"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "At q = 1 the 5 highest-loss of 10 sampled devices get a mean 0.748 share of each round's weight, above 0.5 on 5 of 5 seeds.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/mechanism_q1_high_loss_share"
+   ],
+   "display_values": [
+    "1",
+    "5",
+    "10",
+    "0.748",
+    "0.5"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Part of the drop comes from lowering the top: mean average accuracy is 71.2% at q = 0 and 60.2% at q = 1, and q = 1 is lower on 5 of 5 seeds by 5.8 to 17.3 points.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-analysis.json#/per_seed"
+   ],
+   "display_values": [
+    "71.2%",
+    "60.2%",
+    "0",
+    "1",
+    "5",
+    "5.8",
+    "17.3"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The baseline did not reproduce the paper's worst 10% gain: 0.0% at both q = 0 and q = 1 on the development seed at 2,000 rounds, against 18.8% and 31.1% in the paper.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "BASELINE_FIDELITY.md",
+    "results/baseline/seed0_r2000.json"
+   ],
+   "display_values": [
+    "10%",
+    "0.0%",
+    "0",
+    "1",
+    "2,000",
+    "18.8%",
+    "31.1%"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "An independent validator passed 150 of 150 checks and rejected 6 of 6 planted corruptions; a clean rerun of seed 1 matched 339 of 339 values within 1e-9.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension-validation.json#/passed",
+    "results/rerun.json#/values_compared"
+   ],
+   "display_values": [
+    "150",
+    "6",
+    "1",
+    "339",
+    "1e-9"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Scope: a NumPy reimplementation on regenerated Synthetic data at 2,000 rounds, 10% of the paper's 20,000; no claim about the released code or the authors' data.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "PROTOCOL.md",
+    "FEASIBILITY.md"
+   ],
+   "display_values": [
+    "2,000",
+    "10%",
+    "20,000"
+   ]
+  }
+ ]
+}

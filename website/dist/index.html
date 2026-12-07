@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Loss weighting or step length in q-FedAvg</title>
+  <meta name="description" content="A step-length ablation of q-FedAvg on the Synthetic federated task: which part of the method narrows the accuracy spread across devices.">
+  <script type="module" crossorigin src="/qfedavg-step-ablation/assets/main-CKpKvnDU.js"></script>
+  <link rel="stylesheet" crossorigin href="/qfedavg-step-ablation/assets/main-DapOL3hb.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent study of q-FFL, Fair Resource Allocation in Federated Learning (ICLR)</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. Check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+
+    <section class="hero" aria-labelledby="question">
+      <div class="hero-text">
+        <h1 id="question">When q-FedAvg narrows the accuracy gap between devices, is it the loss weighting or the step length doing the work?</h1>
+        <h2 class="sub">What the paper showed, on its Synthetic (1, 1) task</h2>
+        <p>q-FFL reweights each sampled device by its loss raised to the power q. In the paper's Table 1, q = 1 raised worst 10% device test accuracy from 18.8% at q = 0 to 31.1%. The paper does not separate the weighting from the step length that comes with it.</p>
+        <h2 class="sub">What we found, 5 data seeds at 2,000 rounds</h2>
+        <p class="finding">Loss weighting carries most of q-FedAvg's variance drop here. The step_only arm minus q = 1 has a mean device accuracy variance gap of 300.5 percent squared, 95% interval 177.9 to 423.2, over 5 data seeds.</p>
+        <p>Control: q = 1 holds the same step length and adds the weighting. Mean device test accuracy variance is 1409.5 at q = 0, 1278.7 for step_only and 978.1 at q = 1.</p>
+        <p><a class="action" href="#bench">Inspect the devices seed by seed</a></p>
+      </div>
+      <figure class="hero-figure" aria-labelledby="hero-cap">
+        <figcaption id="hero-cap">Saved example: every device on one data seed, test accuracy at 2,000 rounds, one row per arm</figcaption>
+        <div id="hero-ruler" class="ruler-slot"></div>
+      </figure>
+    </section>
+
+    <div class="halves">
+      <section aria-labelledby="paper-h" class="half">
+        <h2 id="paper-h">The paper: q-FFL on Synthetic (1, 1), 20,000 rounds, the authors' data</h2>
+        <h3>What it set out to do</h3>
+        <p>Federated training that averages device updates can serve the typical device well and the worst-off devices badly. q-FFL asks for a more uniform accuracy across devices, with q setting how strongly.</p>
+        <h3>The method in plain terms</h3>
+        <p>Each round, the server samples devices and each runs local training. q-FedAvg then weights each device's update by its loss to the power q and scales the server step by the summed weighted losses over an estimate of the summed curvature. At q = 0 it is plain FedAvg.</p>
+        <h3>What it reported</h3>
+        <p>On Synthetic, moving from q = 0 to q = 1 raised worst 10% test accuracy from 18.8% to 31.1% and lowered the variance of device accuracies.</p>
+      </section>
+
+      <section aria-labelledby="ours-h" class="half">
+        <h2 id="ours-h">Our work: NumPy q-FedAvg on regenerated Synthetic data, 2,000 rounds</h2>
+        <h3>Reproduction on the development seed: how close we came</h3>
+        <p>The baseline did not reproduce the paper's worst 10% gain: 0.0% at both q = 0 and q = 1 on the development seed at 2,000 rounds, against 18.8% and 31.1% in the paper. The variance ordering did reproduce, so our primary endpoint is variance.</p>
+        <p>Scope: a NumPy reimplementation on regenerated Synthetic data at 2,000 rounds, 10% of the paper's 20,000; no claim about the released code or the authors' data.</p>
+        <h3>Extension on 5 held-out data seeds: step length without the weighting</h3>
+        <p>We added a step_only arm: the q = 1 step length applied to the uniform mean of the device updates. If step_only lands near q = 1, the step length does the work; if it stays near q = 0, the weighting does.</p>
+        <p>The gap is positive on 5 of 5 seeds, ranging from 157.4 to 422.7 percent squared.</p>
+        <p>There was an effect to attribute: q = 0 minus q = 1 variance has a mean of 431.4, 95% interval 266.5 to 596.2.</p>
+        <p>At q = 1 the 5 highest-loss of 10 sampled devices get a mean 0.748 share of each round's weight, above 0.5 on 5 of 5 seeds.</p>
+        <p>Part of the drop comes from lowering the top: mean average accuracy is 71.2% at q = 0 and 60.2% at q = 1, and q = 1 is lower on 5 of 5 seeds by 5.8 to 17.3 points.</p>
+      </section>
+    </div>
+
+    <section id="chart" aria-labelledby="chart-h" class="panel">
+      <h2 id="chart-h">Measured gap per data seed, step_only minus q = 1, 2,000 rounds</h2>
+      <p class="note">One dot per seed. The line is the mean with its 95% interval. A gap above zero means removing the weighting left variance higher.</p>
+      <div id="gap-chart" class="scroll-region" role="region" aria-label="Gap per seed chart" tabindex="0"></div>
+    </section>
+
+    <section id="bench" aria-labelledby="bench-h" class="panel">
+      <h2 id="bench-h">Seed bench: our runs, one data seed at a time, 2,000 rounds</h2>
+      <p class="note">What the application does: pick a data seed, pick a device, read its accuracy in each arm, compare two arms across all devices, and export the comparison as a JSON card that the bundled checker accepts.</p>
+      <div id="app" hidden></div>
+    </section>
+
+    <section class="disclosures" aria-label="Details">
+      <details>
+        <summary>Methods</summary>
+        <p>Separately implemented NumPy q-FedAvg: multinomial logistic regression, cross entropy only (as in the released code), 10 sampled devices per round, learning rate and batch as in the paper's appendix. Three arms per data seed: q = 0, q = 1 and step_only. Data seeds 1 to 5 were fixed before any extension run, and the protocol was sealed by hash first.</p>
+      </details>
+      <details>
+        <summary>Limits</summary>
+        <p>Scope: a NumPy reimplementation on regenerated Synthetic data at 2,000 rounds, 10% of the paper's 20,000; no claim about the released code or the authors' data. The paper does not test this ablation, so this result does not contradict it.</p>
+      </details>
+      <details>
+        <summary>Checks</summary>
+        <p>An independent validator passed 150 of 150 checks and rejected 6 of 6 planted corruptions; a clean rerun of seed 1 matched 339 of 339 values within 1e-9.</p>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <ul>
+          <li>Li, Sanjabi, Beirami and Smith, Fair Resource Allocation in Federated Learning, ICLR. <a href="https://arxiv.org/abs/1905.10497">arXiv abstract</a>.</li>
+          <li>Released code: <a href="https://github.com/litian96/fair_flearn">fair_flearn</a>, MIT License. Read for the trainer and the Synthetic generator; our code is a separate NumPy implementation.</li>
+          <li>Design review used the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Fair Resource Allocation in Federated Learning; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/qfedavg-step-ablation">Source and supplied research evidence</a></p></body>
+</html>
