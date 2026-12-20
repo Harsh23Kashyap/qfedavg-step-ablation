@@ -22,7 +22,8 @@
 
     <section class="hero" aria-labelledby="question">
       <div class="hero-text">
-        <h1 id="question">When q-FedAvg narrows the accuracy gap between devices, is it the loss weighting or the step length doing the work?</h1>
+        <h1 id="question">Why federated accuracy gaps change</h1>
+<details class="study-question"><summary>Read the full question</summary><p>When q-FedAvg narrows the accuracy gap between devices, is it the loss weighting or the step length doing the work?</p></details>
         <h2 class="sub">What the paper showed, on its Synthetic (1, 1) task</h2>
         <p>q-FFL reweights each sampled device by its loss raised to the power q. In the paper's Table 1, q = 1 raised worst 10% device test accuracy from 18.8% at q = 0 to 31.1%. The paper does not separate the weighting from the step length that comes with it.</p>
         <h2 class="sub">What we found, 5 data seeds at 2,000 rounds</h2>
